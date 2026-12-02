@@ -18,7 +18,7 @@ echo  5. Sample メールアドレス
 echo  q. 終了
 echo.
 set "NO="
-set /p NO="番号を入力: "
+set /p NO="番号を入力： "
 
 if /i "%NO%"=="q" exit /b
 set "VAL="
